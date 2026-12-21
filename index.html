@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- Smart IT Support and Helpdesk System. Developed by Abdalmahmoud Adil Alnoor Suliman. عبدالمحمود عادل النور سليمان -->
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart IT Support | Abdalmahmoud Adil Alnoor Suliman</title>
+<meta name="description" content="Premium smart IT support and helpdesk system by Abdalmahmoud Adil Alnoor Suliman">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">IT</div>
+      <div><h1 data-i18n="brand">Smart IT Support</h1><p data-i18n="tagline">Helpdesk, SLA and knowledge in one place</p></div>
+    </div>
+    <div class="credit-card">
+      <span data-i18n="developedBy">Developed by</span>
+      <strong>Abdalmahmoud Adil Alnoor Suliman</strong>
+      <small>عبدالمحمود عادل النور سليمان</small>
+    </div>
+    <nav class="nav" id="mainNav"></nav>
+    <div class="side-box">
+      <h3 data-i18n="demoAccounts">Demo accounts, one click</h3>
+      <div id="demoAccounts"></div>
+      <p class="hint" data-i18n="demoNote">Honest demo data. Everything is saved only in your browser.</p>
+    </div>
+    <div class="side-actions">
+      <button class="ghost" id="langToggle">العربية</button>
+      <button class="ghost" id="themeToggle">◐</button>
+      <button class="ghost" id="resetDemo" data-i18n="reset">Reset demo</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h2 id="pageTitle">Dashboard</h2>
+        <p id="pageSubtitle"></p>
+      </div>
+      <div class="top-actions">
+        <div class="search-wrap"><span>⌕</span><input id="globalSearch" type="search"></div>
+        <button class="icon-btn" id="bellBtn" aria-label="Notifications">🔔<b id="bellCount"></b></button>
+        <div class="user-chip"><div class="avatar" id="userAvatar">A</div><div><strong id="userName"></strong><small id="userRole"></small></div></div>
+        <button class="primary" id="newTicketBtn" data-i18n="newTicket">New ticket</button>
+      </div>
+    </header>
+
+    <section id="view-dashboard" class="view"></section>
+    <section id="view-tickets" class="view hidden"></section>
+    <section id="view-create" class="view hidden"></section>
+    <section id="view-kb" class="view hidden"></section>
+    <section id="view-analytics" class="view hidden"></section>
+    <section id="view-notifications" class="view hidden"></section>
+
+    <footer class="footer">
+      <span>© 2026 Abdalmahmoud Adil Alnoor Suliman · عبدالمحمود عادل النور سليمان</span>
+      <span data-i18n="footerNote">Smart classification is transparent rule based scoring, not a fake AI claim.</span>
+    </footer>
+  </main>
+</div>
+
+<div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+<aside class="drawer hidden" id="ticketDrawer" aria-live="polite"></aside>
+<div class="toast hidden" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
